@@ -1,4 +1,4 @@
 **Wiki**
 
-* [Home]
-* [Page 2]
+* [Home](https://github.com/16rifi/JagAB/wiki/Home/)
+* [Page 2](https://github.com/16rifi/JagAB/wiki/Page_2/)
