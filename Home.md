@@ -1,1 +1,1 @@
-### Welcome to the JagAB wiki!
+### **Welcome to the JagAB wiki!**
