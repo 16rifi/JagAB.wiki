@@ -1,3 +1,10 @@
+### **Förklaring och motivering**
+Detta är ett grupparbete i gränssnittsdesign där vi skulle ta en existerande hemsida, i detta fall arngren.net, och förbättra den. Sidan skulle bli mer användaranpassad och enklare att förstå och hitta saker. Uppgiften krävde inte att hemsidan var helt komplett utan skulle vara mer av ett koncept. Detta är anledningen till att allting inte funkar ännu, såsom sökfunktionen osv.
+Anledningen till att jag valt denna uppgift är att det visar på hur jag kan hitta problem i existerande system och förbättra dem, även från grunden om det behövs.
+
+
+
+# **Arbete**
 Lektion 1:
 Hemsida: arngren.net http://arngren.net/ 
 Nya hemsida (gitlab): https://git.ssis.nu/16jesu/Arngren-Revamp.git 
