@@ -1,0 +1,53 @@
+Lektion 1:
+Hemsida: arngren.net http://arngren.net/ 
+Nya hemsida (gitlab): https://git.ssis.nu/16jesu/Arngren-Revamp.git 
+
+Bygga om hemsidan med samma funktioner men enklare.
+Användare: Norska blocket, folk som vill köpa billiga begagnade varor.
+
+Use case:
+
+
+ 
+
+
+Nuvarande problem:
+Stora dimensioner
+Alldeles för mycket som händer på hemsidan
+Dålig struktur
+Man vet inte vad man ska göra när man kommer in.
+Vart ska man gå?
+Tydligt exempel av Hick’s law: Väldigt många grejer på skärmen leder till att det tar mycket längre tid att hitta vad man vill.
+
+Preliminär lösning:
+Mycket plats “luftigt”
+Få navigeringsknappar så att användaren inte blir förvirrad
+
+Test 1: 
+Hitta hus: klickade på hus
+annan väg: söker på houses, letar i dropdown menyn, men hittar det han söker.
+Opinion: Visually appealing, easy look.
+
+Test 2:
+Motorcyklar: klickar på motorcyklar
+Ta sig hem: klickar på arngren.
+
+Test 3:
+Vad tänker du?:
+Inget syfte? Visa priser för att visa att man kan köpa söker.
+Motorcycles och cars borde vara i samma kategori. bredare kategorier.
+logga in är perfekt.
+
+
+
+
+Sammanfattning/slutsats för förbättringar:
+
+lägga till kategorier i dropdown menyn
+next page på motorcyklar ger hus eller bilar, 
+Lägga till en tydligare startsida. 
+Lägga till priser gör det mer tydligt vilken sorts hemsida det är. Kanske “nu rea på: bla bla bla”.
+Större marginal mellan cards (“cards” är artiklarna)?
+
+https://git.ssis.nu/16jesu/Arngren-Revamp.git
+
