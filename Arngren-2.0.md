@@ -6,7 +6,9 @@ Bygga om hemsidan med samma funktioner men enklare.
 Användare: Norska blocket, folk som vill köpa billiga begagnade varor.
 
 Use case:
-
+![use case 1](https://cdn.discordapp.com/attachments/441198860061245452/488659738440106045/unknown.png)
+![use case 2](https://cdn.discordapp.com/attachments/441198860061245452/488660015314501634/unknown.png)
+![use case 3](https://cdn.discordapp.com/attachments/441198860061245452/488660302452359178/unknown.png)
 
  
 
