@@ -1,0 +1,48 @@
+### Förklaring och motivering
+Detta är en fördjupning i boken _Hundraåringen som klev ut ur fönstret och försvann_ med en fokus på litteraturvetenskap och hur litteraturen från historien har påverkat dagens skönlitteratur.
+Jag har med denna text för att visa att jag kan koppla ihop olika verk genom bland annat stil, även hundratals år tillbaka i historien.
+
+# Arbete
+
+En litteraturvetenskaplig fördjupning i “Hundraåringen som klev ut genom fönstret och försvann”
+
+Hundraåringen som klev ut genom fönstret och försvann är skriven av Jonas Jonasson år 2009. Den handlar om när Allan Karlsson, en man vid hundra års ålder, smet från sin födelsedagsfest och får i farten med sig en resväska med 50 miljoner kronor från busshållplatsen. Under bokens gång får han både ägarna till väskan efter sig, vilka visar sig vara en kriminell organisation vid namn Never Again, och polisen. Parallellt med allt detta berättas också Allans otroliga livshistoria, han verkar ha varit med under alla 1900-talets viktiga händelser, han var den som kom på idén till USA:s atombomb, och gav av misstag bomben även till Sovjet, han räddade General Francos liv under spanska inbördeskriget och så vidare.
+
+Realism och romantik
+
+Karaktären Allan Karlsson har drag som passar in i realismen. Realismen var en epok från ca 1830-1860. Realismen var något av en reaktion på Romantiken, en epok där romaner och andra litterära verk ofta visade väldigt starka känslor, ofta överdrivet starka. Ett exempel på det är Den unge Werthers lidanden, där nästan hela boken bara berättar om hur ledsen huvudkaraktären är. Allan Karlsson är nästan gör nästan en 180-graders sväng från romantiska karaktärer, han visar sällan starka känslor och tänker ofta inte så mycket på vad som händer. På så sätt berättas händelser i boken på ett sätt som blir mer objektivt, likt hur litteraturen var under realismen, istället för subjektivt som romantiken. Allan lever på detta sätt genom nästan hela boken, och det är just på grund av att han är så fördomslös och tänker igenom saker så lite som han hamnar i alla de otroliga situationerna.
+I kapitel 28 så ändras det helt plötsligt när Allan hittar en kattunge vid dörren. Han tar hand om den och ger den namnet Molotov. Molotov lockar fram starka känslor som man aldrig annars får se från Allan i boken. Man läser om hur han har långa pratstunder med katten och sitter och kliar den på huvudet. De starkaste känslorna kommer dock när Molotov blir dödad av en räv. Då blir Allan för första gången i sitt liv riktigt arg och gör något han aldrig gjort förr, han svär. I detta kapitel blir romanen mycket mer romantisk i och med att känslorna väller över för Allan, medan realismen får ta något av ett baksäte då världen, för Allan, jobbar mot honom. De starka känslorna är vad som driver Allans handlingar i detta kapitel, fram till att han spränger sitt eget hus för att döda räven. Efter han lyckas med det går berättelsen tillbaka till sin mer realistiska sida när Allan återigen blir lugn och låter världen ta honom dit den vill.
+(Wikipedia, 2017 & 2018)
+Något mer som kan kopplas till realismen är att historien är just realistisk. Nästan hela berättelsen är baserad på hur 1900-talet faktiska historia. Att berättelser ska vara baserade på fakta är en av de viktigaste delarna av den realistiska litteraturen. Naturligtvis är inte allt fakta, Allan Karlsson som person har aldrig existerat och har bara hittats på av författaren, och det är förmodligen inte heller någon person som varit med om alla händelser Allan var med om i boken. Däremot passar hela historien ihop på ett väldigt logiskt sätt. Atombomben är ett väldigt bra exempel på detta. I vår egen historia kom amerikanerna på atombomben först, efter bara några år hade Sovjetunionen också utvecklat atombomben, och den var oroväckande lik den amerikanska designen vilket skapade misstankar om spionage. Jonas Jonasson ger en påhittad förklaring till hur det kunde ha hänt, att det var svensken Allan Karlsson som jobbat i en amerikansk armébas och var den som kom på det sista som behövdes för att bygga bomben för att sedan bli skickad hem till Sverige efter att ha blivit bra vän med President Truman. Väl hemma på hotellet möter han en ryss och som han följer till Sovjet och råkar i fyllan på färden dit läcka vad ryssarna behövde för att bygga en egen atombomb.
+Den enda delen som inte bygger på historia och fakta är det som utspelar sig i nutid (eller runt maj 2005 för att vara exakt). Där verkar allt som händer vara helt påhittad då inget av vad som händer egentligen har hänt på riktigt utan tiden det utspelar sig har valts just för att det händer efter alla Allans andra äventyr.
+
+Språket i boken är dessutom skrivet på ett enkelt sätt, något som under realismen sågs som viktigt. Nästan allt som sägs på andra språk översatt till svenska och berättat som om någon samtalar med Allan på svenska, även om både Allan och de andra oftast talar andra språk än Svenska.
+(Gustavsson och Wivast, 2016)
+
+Antiken
+
+Jonas Jonasson kan ha tagit ganska mycket inspiration till boken från ett av antikens mest kända dramer, Kung Oidipus. Det finns tydliga kopplingar i hur historien berättas och hur karaktärer dyker upp. I både Kung Oidipus och Hundraåringen får man som läsare eller åskådare veta vad som kommer att hända senare i berättelsen. I Kung Oidipus får huvudpersonen Oidipus höra av ett Orakel att han kommer döda sin far och gifta sig med sin mor, och båda sakerna händer också senare i dramat, dock utan att Oidipus vet om det. Det fungerar inte på samma sätt i Hundraåringen men det är ändå likt, eftersom att man får veta att Allan är på ålderdomshem i början av boken förstår man att det också är där historien som handlar om Allans liv kommer att sluta. Likheterna är inte slut där, utan likt hur Oidipus förstår att han dödat sin far och gift sin mor efter att båda sakerna har hänt förstår Allan vad för konsekvenser hans handlingar har fått. Ett exempel är i kapitel 16 när han åker till Sovjetunionen i ubåt. Under en turen till Sovjet sitter han och pratar med en man vid namn Julij Borisovitj Popov och får i sig lite för stor mängd alkoholhaltiga drycker. Senare möter han Stalin som vill att Allan ska hjälpa till att bygga en atombomb. När går fel blir Stalin väldigt arg, och Allan bestämmer sig för att inte hjälpa ryssarna med bomben. Det verkar inte ha spelat någon roll för ett antal år senare förstår Allan att allt alkohol gjort att han har läckt ut för mycket, han har av misstag gett Julij tillräckligt med information för att bygga bomben ändå.
+
+Många av karaktärerna i romanen är lika hur Aristoteles tyckte att karaktärer skulle vara, “runda”. En “rund” karaktär har både bra och dåliga sidor. Några exempel från boken är Allans nyblivne kompis Julius. Julius är lojal till Allan genom hela boken (detta kan dock bero på att Allan har 50 miljoner kontant med sig) och blir en bättre och bättre vän ju längre tid som går. Hans dåliga egenskaper är ganska tydliga, för det första är han en tjuv och betalar inte för ström och troligen inte mat heller, utan stjäl allt istället, för det andra verkar han vara dålig på att vara social, för innan han mötte Allan bodde han ensam och ganska isolerad från omvärlden.
+Ett annat exempel är Chefen, han är huvudet av en kriminell organisation som bland annat säljer droger och gör inbrott. Han har bättre sidor också, bland annat att kunna ljuga trovärdigt (vilket i detta fall är en bra egenskap) vilket tillsammans med Allans färdigheter inom samma sak gör att de klarar sig från att hamna i rättegång.
+(Gustavsson och Wivast, 2016)
+
+Upplysningen
+Allan är en man som inte bryr sig om politik alls och det är nog en av de stora anledningarna till hans äventyr. Han krigar för både kommunister och fascister i spanska inbördeskriget, han är i både USA och Sovjet under kalla kriget och så vidare. Man kan alltså se att han inte har något intresse i politik alls. Det är samma sak med religion, Allan är inte religiös men han tar inte illa upp alls om någon är det, det är ju deras val. Allt detta kan liknas vid tankesättet under Upplysningstiden. Allans icke befintliga intresse i religion liknar hur man började tro att Gud egentligen inte fanns, som när man började upptäcka att kyrkan hade fel om exempelvis att jorden var universums mittpunkt. Folk började istället tänka mer vetenskapligt på saker. Ett exempel på vetenskapligt tänkande är Isaac Newtons arbete inom fysiken. Vissa menade att det inte fanns någon gud alls och tyckte att det enda som fanns var det man kunde se och ta på, dessa personer blev ateister, alltså att de inte är troende. Allan avvisar alla försök från en brittisk präst i Iran att försöka få honom att bli troende.
+Att Allan vill slippa politik och religion så mycket som möjligt kan också ha kommit från upplysningstiden. En allt vanligare tanke under den tiden var att Gud endast skapade världen, och därmed ingrep han inte i folks liv och styrde och ställde. Detta sätt att se på gud brukar kallas för deism. Idéerna om att ingen bestämde över världen kan ha influerat hur Allan tycker att politiken och religionen inte ska få bestämma över honom.
+(Gustavsson och Wivast, 2016)
+
+Wikipedia (2018) Hundraåringen som klev ut genom fönstret och försvann.
+Hämtad 2018-05-16 från:
+https://sv.wikipedia.org/wiki/Hundra%C3%A5ringen_som_klev_ut_genom_f%C3%B6nstret_och_f%C3%B6rsvann 
+
+Wikipedia (2017) Realismens litteratur.
+Hämtad 2018-05-21 från:
+https://sv.wikipedia.org/wiki/Realismens_litteratur 
+
+Wikipedia (2018) Romantiken.
+Hämtad 2018-05-21 från:
+https://sv.wikipedia.org/wiki/Romantiken 
+
+Gustafsson, Linda och Wivast, Uno. (2016) Språket och berättelsen 2. Malmö: Gleerups Utbildning AB
+
